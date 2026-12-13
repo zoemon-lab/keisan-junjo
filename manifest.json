@@ -1,0 +1,27 @@
+{
+  "name": "ケイサンノジュンジョ｜計算の順序",
+  "short_name": "ケイサンノジュンジョ",
+  "description": "−3²＋4×(2−5)÷6 のような式を入れると、次に計算するところに色をつけて「＝」の行を1つずつ増やしていきます（分数・小数も正確に）。練習は2種類：式の中の「次に計算する記号」をタップしていく『次はどこ？』と、答えを入れて途中の式を見",
+  "id": "/keisan-junjo/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0284c7",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
